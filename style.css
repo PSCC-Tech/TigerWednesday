@@ -1,0 +1,9 @@
+body{
+    background-image: url(images/sky.jpg);
+}
+
+#card{
+    font-size: 2rem;
+    font-family: 'Raleway', sans-serif;
+    margin-top: 12rem;
+}
